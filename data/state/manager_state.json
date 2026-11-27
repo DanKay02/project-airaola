@@ -1,5 +1,5 @@
 {
-  "current_gameweek": 12,
+  "current_gameweek": 13,
   "free_transfers": 1,
   "bank": 0.7,
   "last_processed_gameweek": 12,
@@ -1228,6 +1228,15 @@
       "gameweek": 12,
       "free_transfers_ready": 1,
       "bank": 0.7,
+      "active_chip_period": "first_half"
+    },
+    {
+      "event": "GAMEWEEK_ADVANCED",
+      "from_gameweek": 12,
+      "to_gameweek": 13,
+      "free_transfers_available": 1,
+      "bank": 0.7,
+      "expired_first_half_chips": [],
       "active_chip_period": "first_half"
     }
   ]
