@@ -1,24 +1,16 @@
 {
   "current_gameweek": 14,
   "free_transfers": 1,
-  "bank": 1.7,
-  "last_processed_gameweek": 13,
+  "bank": 1.8,
+  "last_processed_gameweek": 14,
   "squad": [
     {
       "player_id": 4,
       "purchase_price": 8.0
     },
     {
-      "player_id": 384,
-      "purchase_price": 5.5
-    },
-    {
       "player_id": 572,
       "purchase_price": 4.5
-    },
-    {
-      "player_id": 8,
-      "purchase_price": 5.6
     },
     {
       "player_id": 426,
@@ -63,6 +55,14 @@
     {
       "player_id": 86,
       "purchase_price": 5.5
+    },
+    {
+      "player_id": 385,
+      "purchase_price": 5.1
+    },
+    {
+      "player_id": 60,
+      "purchase_price": 5.8
     }
   ],
   "chips": {
@@ -576,6 +576,42 @@
           "next_gameweek_gain": 1.63
         }
       ]
+    },
+    {
+      "gameweek": 14,
+      "decision": "EXECUTE",
+      "free_transfers_before": 1,
+      "free_transfers_after": 1,
+      "transfers_used": 2,
+      "hit_cost": 4.0,
+      "gross_projected_gain": 13.1,
+      "net_strategic_gain": 8.35,
+      "bank_before": 1.7,
+      "bank_after": 1.8,
+      "moves": [
+        {
+          "player_out_id": 384,
+          "player_out_name": "Gianluigi Donnarumma",
+          "player_in_id": 385,
+          "player_in_name": "James Trafford",
+          "position": "GKP",
+          "selling_price": 5.4,
+          "purchase_price": 5.1,
+          "projected_gain": 6.67,
+          "next_gameweek_gain": 2.21
+        },
+        {
+          "player_out_id": 8,
+          "player_out_name": "Riccardo Calafiori",
+          "player_in_id": 60,
+          "player_in_name": "James Hill",
+          "position": "DEF",
+          "selling_price": 5.6,
+          "purchase_price": 5.8,
+          "projected_gain": 6.43,
+          "next_gameweek_gain": 2.18
+        }
+      ]
     }
   ],
   "chip_history": [
@@ -1014,6 +1050,15 @@
       "adjusted_gain": 0.0,
       "recommendation_strength": "HOLD",
       "reason": "No available chip clears Airaola's execution threshold. The strongest rejected option was WILDCARD at 27.64 adjusted points against a 18.00 threshold."
+    },
+    {
+      "gameweek": 14,
+      "period": "first_half",
+      "decision": "NO CHIP",
+      "projected_gain": 0.0,
+      "adjusted_gain": 0.0,
+      "recommendation_strength": "HOLD",
+      "reason": "No available chip clears Airaola's execution threshold. The strongest rejected option was WILDCARD at 23.21 adjusted points against a 18.00 threshold."
     }
   ],
   "lifecycle_history": [
@@ -1298,6 +1343,13 @@
       "free_transfers_available": 1,
       "bank": 1.7,
       "expired_first_half_chips": [],
+      "active_chip_period": "first_half"
+    },
+    {
+      "event": "GAMEWEEK_PROCESSED",
+      "gameweek": 14,
+      "free_transfers_ready": 1,
+      "bank": 1.8,
       "active_chip_period": "first_half"
     }
   ]
