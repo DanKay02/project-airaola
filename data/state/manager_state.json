@@ -1,8 +1,8 @@
 {
   "current_gameweek": 15,
   "free_transfers": 1,
-  "bank": 1.8,
-  "last_processed_gameweek": 14,
+  "bank": 2.6,
+  "last_processed_gameweek": 15,
   "squad": [
     {
       "player_id": 4,
@@ -41,10 +41,6 @@
       "purchase_price": 4.5
     },
     {
-      "player_id": 166,
-      "purchase_price": 7.2
-    },
-    {
       "player_id": 366,
       "purchase_price": 7.4
     },
@@ -63,6 +59,10 @@
     {
       "player_id": 60,
       "purchase_price": 5.8
+    },
+    {
+      "player_id": 346,
+      "purchase_price": 6.3
     }
   ],
   "chips": {
@@ -612,6 +612,31 @@
           "next_gameweek_gain": 2.18
         }
       ]
+    },
+    {
+      "gameweek": 15,
+      "decision": "EXECUTE",
+      "free_transfers_before": 1,
+      "free_transfers_after": 1,
+      "transfers_used": 1,
+      "hit_cost": 0.0,
+      "gross_projected_gain": 7.51,
+      "net_strategic_gain": 6.76,
+      "bank_before": 1.8,
+      "bank_after": 2.6,
+      "moves": [
+        {
+          "player_out_id": 166,
+          "player_out_name": "Nicolas Jackson",
+          "player_in_id": 346,
+          "player_in_name": "Dominic Calvert-Lewin",
+          "position": "FWD",
+          "selling_price": 7.1,
+          "purchase_price": 6.3,
+          "projected_gain": 7.51,
+          "next_gameweek_gain": 0.35
+        }
+      ]
     }
   ],
   "chip_history": [
@@ -1059,6 +1084,15 @@
       "adjusted_gain": 0.0,
       "recommendation_strength": "HOLD",
       "reason": "No available chip clears Airaola's execution threshold. The strongest rejected option was WILDCARD at 23.21 adjusted points against a 18.00 threshold."
+    },
+    {
+      "gameweek": 15,
+      "period": "first_half",
+      "decision": "NO CHIP",
+      "projected_gain": 0.0,
+      "adjusted_gain": 0.0,
+      "recommendation_strength": "HOLD",
+      "reason": "No available chip clears Airaola's execution threshold. The strongest rejected option was WILDCARD at 23.30 adjusted points against a 18.00 threshold."
     }
   ],
   "lifecycle_history": [
@@ -1359,6 +1393,13 @@
       "free_transfers_available": 1,
       "bank": 1.8,
       "expired_first_half_chips": [],
+      "active_chip_period": "first_half"
+    },
+    {
+      "event": "GAMEWEEK_PROCESSED",
+      "gameweek": 15,
+      "free_transfers_ready": 1,
+      "bank": 2.6,
       "active_chip_period": "first_half"
     }
   ]

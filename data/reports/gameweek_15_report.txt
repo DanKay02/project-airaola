@@ -1,0 +1,76 @@
+====================================================================
+PROJECT AIRAOLA | GAMEWEEK 15 DECISION REPORT
+Data. Decisions. Domination.
+====================================================================
+
+DEADLINE
+Official deadline: Gameweek 15, 2026-12-12 13:30 GMT
+Hours remaining: 22.57
+Analysis window: ON TIME
+Season-clock status: STATE AHEAD
+
+FINANCE
+Squad purchase value: £97.5m
+Current market value: £100.1m
+Official selling value: £98.1m
+Money in bank: £1.8m
+Available budget: £99.9m
+
+TRANSFER DECISION
+Decision: EXECUTE
+Recommendation strength: VERY STRONG
+Gross projected gain: +7.51
+Net strategic gain: +6.76
+Hit cost: 0.00
+Reason: The 1-transfer plan adds 7.51 projected points before strategic costs and 6.76 points after them. Its complexity-adjusted execution threshold is 1.50. Hit transfers must also clear Airaola's marginal-gain safeguards. Official selling prices were used for every outgoing player.
+
+MANUAL TRANSFER ACTIONS
+- Sell Nicolas Jackson (£7.1m) and buy Dominic Calvert-Lewin (£6.3m).
+
+STARTING XI
+Formation: 3-4-3
+- GKP: Konstantinos Tzolakis (Hull City) | 4.83 pts
+- DEF: Maxim De Cuyper (Brighton) | 5.45 pts
+- DEF: Gabriel dos Santos Magalhães (Arsenal) | 5.19 pts
+- DEF: Jan Paul van Hecke (Spurs) | 4.43 pts
+- MID: Florian Wirtz (Liverpool) [C] | 5.85 pts
+- MID: Bruno Borges Fernandes (Man Utd) [VC] | 5.50 pts
+- MID: Pascal Groß (Brighton) | 4.81 pts
+- MID: Keane Lewis-Potter (Brentford) | 4.33 pts
+- FWD: Alexander Isak (Liverpool) | 4.76 pts
+- FWD: Dominic Calvert-Lewin (Leeds) | 4.36 pts
+- FWD: Charalampos Kostoulas (Brighton) | 4.22 pts
+
+Captain: Florian Wirtz (5.85 pts)
+Vice-captain: Bruno Borges Fernandes (5.50 pts)
+Projected XI points before captaincy: 53.73
+Projected team total with captaincy: 59.58
+
+BENCH
+- 1. James Hill (Bournemouth, DEF) | 3.48 pts
+- 2. Marcus Tavernier (Bournemouth, MID) | 3.60 pts
+- 3. James Justin (Leeds, DEF) | 3.10 pts
+- 4. James Trafford (Leeds, GKP) | 3.18 pts
+Projected bench points: 13.36
+
+CHIP DECISION
+Decision: NO CHIP
+Recommendation strength: HOLD
+Projected gain: +0.00
+Adjusted gain: +0.00
+Reason: No available chip clears Airaola's execution threshold. The strongest rejected option was WILDCARD at 23.30 adjusted points against a 18.00 threshold.
+
+MANUAL CHIP ACTION
+- Do not activate a chip.
+
+LIFECYCLE
+Lifecycle status: PROCESSED
+Deadline recommendation: The saved manager state is ahead of the official FPL season clock. Do not advance or process another Gameweek until official data catches up.
+
+FINAL CHECKLIST
+- Complete the listed transfers in FPL.
+- Set captain to Florian Wirtz.
+- Set vice-captain to Bruno Borges Fernandes.
+- Arrange the bench in the listed order.
+- Do not activate a chip.
+- Confirm all changes before the official deadline.
