@@ -1,0 +1,78 @@
+====================================================================
+PROJECT AIRAOLA | GAMEWEEK 16 DECISION REPORT
+Data. Decisions. Domination.
+====================================================================
+
+DEADLINE
+Official deadline: Gameweek 16, 2026-12-19 11:00 GMT
+Hours remaining: 22.47
+Analysis window: ON TIME
+Season-clock status: STATE AHEAD
+
+FINANCE
+Squad purchase value: £96.6m
+Current market value: £99.4m
+Official selling value: £97.2m
+Money in bank: £2.6m
+Available budget: £99.8m
+
+TRANSFER DECISION
+Decision: EXECUTE
+Recommendation strength: VERY STRONG
+Gross projected gain: +12.14
+Net strategic gain: +7.39
+Hit cost: 4.00
+Reason: The 2-transfer plan adds 12.14 projected points before strategic costs and 7.39 points after them. Its complexity-adjusted execution threshold is 3.00. Hit transfers must also clear Airaola's marginal-gain safeguards. Official selling prices were used for every outgoing player.
+
+MANUAL TRANSFER ACTIONS
+- Sell Jan Paul van Hecke (£5.1m) and buy Tarik Muharemović (£5.4m).
+- Sell Dominic Calvert-Lewin (£6.3m) and buy Nicolas Jackson (£7.1m).
+- This plan includes a 4-point hit.
+
+STARTING XI
+Formation: 4-4-2
+- GKP: James Trafford (Leeds) | 4.91 pts
+- DEF: Maxim De Cuyper (Brighton) | 5.74 pts
+- DEF: Gabriel dos Santos Magalhães (Arsenal) | 5.49 pts
+- DEF: James Hill (Bournemouth) | 5.47 pts
+- DEF: Tarik Muharemović (Leeds) | 4.67 pts
+- MID: Pascal Groß (Brighton) [C] | 5.76 pts
+- MID: Florian Wirtz (Liverpool) [VC] | 5.58 pts
+- MID: Marcus Tavernier (Bournemouth) | 5.25 pts
+- MID: Keane Lewis-Potter (Brentford) | 5.07 pts
+- FWD: Charalampos Kostoulas (Brighton) | 5.05 pts
+- FWD: Alexander Isak (Liverpool) | 4.59 pts
+
+Captain: Pascal Groß (5.76 pts)
+Vice-captain: Florian Wirtz (5.58 pts)
+Projected XI points before captaincy: 57.58
+Projected team total with captaincy: 63.34
+
+BENCH
+- 1. Nicolas Jackson (Aston Villa, FWD) | 4.34 pts
+- 2. Bruno Borges Fernandes (Man Utd, MID) | 3.85 pts
+- 3. James Justin (Leeds, DEF) | 3.28 pts
+- 4. Konstantinos Tzolakis (Hull City, GKP) | 3.76 pts
+Projected bench points: 15.23
+
+CHIP DECISION
+Decision: NO CHIP
+Recommendation strength: HOLD
+Projected gain: +0.00
+Adjusted gain: +0.00
+Reason: No available chip clears Airaola's execution threshold. The strongest rejected option was BENCH BOOST at 16.73 adjusted points against a 14.00 threshold.
+
+MANUAL CHIP ACTION
+- Do not activate a chip.
+
+LIFECYCLE
+Lifecycle status: PROCESSED
+Deadline recommendation: The saved manager state is ahead of the official FPL season clock. Do not advance or process another Gameweek until official data catches up.
+
+FINAL CHECKLIST
+- Complete the listed transfers in FPL.
+- Set captain to Pascal Groß.
+- Set vice-captain to Florian Wirtz.
+- Arrange the bench in the listed order.
+- Do not activate a chip.
+- Confirm all changes before the official deadline.
