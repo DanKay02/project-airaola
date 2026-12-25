@@ -1,8 +1,8 @@
 {
   "current_gameweek": 17,
   "free_transfers": 1,
-  "bank": 1.5,
-  "last_processed_gameweek": 16,
+  "bank": 2.2,
+  "last_processed_gameweek": 17,
   "squad": [
     {
       "player_id": 4,
@@ -29,10 +29,6 @@
       "purchase_price": 5.7
     },
     {
-      "player_id": 379,
-      "purchase_price": 9.2
-    },
-    {
       "player_id": 332,
       "purchase_price": 4.5
     },
@@ -43,10 +39,6 @@
     {
       "player_id": 68,
       "purchase_price": 6.9
-    },
-    {
-      "player_id": 86,
-      "purchase_price": 5.5
     },
     {
       "player_id": 385,
@@ -63,6 +55,14 @@
     {
       "player_id": 166,
       "purchase_price": 7.1
+    },
+    {
+      "player_id": 453,
+      "purchase_price": 6.6
+    },
+    {
+      "player_id": 165,
+      "purchase_price": 7.5
     }
   ],
   "chips": {
@@ -70,7 +70,7 @@
       "wildcard": false,
       "free_hit": false,
       "bench_boost": false,
-      "triple_captain": true
+      "triple_captain": false
     },
     "second_half": {
       "wildcard": true,
@@ -673,6 +673,42 @@
           "next_gameweek_gain": 0.21
         }
       ]
+    },
+    {
+      "gameweek": 17,
+      "decision": "EXECUTE",
+      "free_transfers_before": 1,
+      "free_transfers_after": 1,
+      "transfers_used": 2,
+      "hit_cost": 4.0,
+      "gross_projected_gain": 16.65,
+      "net_strategic_gain": 11.9,
+      "bank_before": 1.5,
+      "bank_after": 2.2,
+      "moves": [
+        {
+          "player_out_id": 86,
+          "player_out_name": "Keane Lewis-Potter",
+          "player_in_id": 453,
+          "player_in_name": "Harvey Barnes",
+          "position": "MID",
+          "selling_price": 5.6,
+          "purchase_price": 6.6,
+          "projected_gain": 9.42,
+          "next_gameweek_gain": 1.25
+        },
+        {
+          "player_out_id": 379,
+          "player_out_name": "Alexander Isak",
+          "player_in_id": 165,
+          "player_in_name": "João Pedro Junqueira de Jesus",
+          "position": "FWD",
+          "selling_price": 9.2,
+          "purchase_price": 7.5,
+          "projected_gain": 7.23,
+          "next_gameweek_gain": 1.67
+        }
+      ]
     }
   ],
   "chip_history": [
@@ -1138,6 +1174,22 @@
       "adjusted_gain": 0.0,
       "recommendation_strength": "HOLD",
       "reason": "No available chip clears Airaola's execution threshold. The strongest rejected option was BENCH BOOST at 16.73 adjusted points against a 14.00 threshold."
+    },
+    {
+      "gameweek": 17,
+      "period": "first_half",
+      "decision": "TRIPLE CAPTAIN",
+      "chip_key": "triple_captain",
+      "projected_gain": 6.78,
+      "adjusted_gain": 9.78,
+      "execution_threshold": 8.0,
+      "recommendation_strength": "MODERATE",
+      "captain_name": "Bruno Borges Fernandes",
+      "captain_projected_points": 6.78,
+      "bench_projected_points": 16.25,
+      "reason": "Triple Captain would add one additional copy of the captain's projected 6.78 points. First-half expiry pressure adds 3.00 strategic points.",
+      "persistent_squad_changed": false,
+      "free_transfers_preserved": false
     }
   ],
   "lifecycle_history": [
@@ -1470,6 +1522,13 @@
       "free_transfers_available": 1,
       "bank": 1.5,
       "expired_first_half_chips": [],
+      "active_chip_period": "first_half"
+    },
+    {
+      "event": "GAMEWEEK_PROCESSED",
+      "gameweek": 17,
+      "free_transfers_ready": 1,
+      "bank": 2.2,
       "active_chip_period": "first_half"
     }
   ]

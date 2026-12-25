@@ -1,0 +1,78 @@
+====================================================================
+PROJECT AIRAOLA | GAMEWEEK 17 DECISION REPORT
+Data. Decisions. Domination.
+====================================================================
+
+DEADLINE
+Official deadline: Gameweek 17, 2026-12-26 11:00 GMT
+Hours remaining: 21.43
+Analysis window: ON TIME
+Season-clock status: STATE AHEAD
+
+FINANCE
+Squad purchase value: £97.8m
+Current market value: £100.4m
+Official selling value: £98.4m
+Money in bank: £1.5m
+Available budget: £99.9m
+
+TRANSFER DECISION
+Decision: EXECUTE
+Recommendation strength: EXCEPTIONAL
+Gross projected gain: +16.65
+Net strategic gain: +11.90
+Hit cost: 4.00
+Reason: The 2-transfer plan adds 16.65 projected points before strategic costs and 11.90 points after them. Its complexity-adjusted execution threshold is 3.00. Hit transfers must also clear Airaola's marginal-gain safeguards. Official selling prices were used for every outgoing player.
+
+MANUAL TRANSFER ACTIONS
+- Sell Keane Lewis-Potter (£5.6m) and buy Harvey Barnes (£6.6m).
+- Sell Alexander Isak (£9.2m) and buy João Pedro Junqueira de Jesus (£7.5m).
+- This plan includes a 4-point hit.
+
+STARTING XI
+Formation: 3-4-3
+- GKP: James Trafford (Leeds) | 4.23 pts
+- DEF: Maxim De Cuyper (Brighton) | 5.98 pts
+- DEF: Gabriel dos Santos Magalhães (Arsenal) | 4.95 pts
+- DEF: James Hill (Bournemouth) | 4.19 pts
+- MID: Bruno Borges Fernandes (Man Utd) [C] | 6.78 pts
+- MID: Harvey Barnes (Newcastle) [VC] | 5.68 pts
+- MID: Pascal Groß (Brighton) | 5.44 pts
+- MID: Florian Wirtz (Liverpool) | 4.79 pts
+- FWD: João Pedro Junqueira de Jesus (Chelsea) | 5.61 pts
+- FWD: Nicolas Jackson (Aston Villa) | 5.17 pts
+- FWD: Charalampos Kostoulas (Brighton) | 4.46 pts
+
+Captain: Bruno Borges Fernandes (6.78 pts)
+Vice-captain: Harvey Barnes (5.68 pts)
+Projected XI points before captaincy: 57.28
+Projected team total with captaincy: 64.06
+
+BENCH
+- 1. Marcus Tavernier (Bournemouth, MID) | 4.33 pts
+- 2. Tarik Muharemović (Leeds, DEF) | 4.02 pts
+- 3. James Justin (Leeds, DEF) | 3.72 pts
+- 4. Konstantinos Tzolakis (Hull City, GKP) | 4.18 pts
+Projected bench points: 16.25
+
+CHIP DECISION
+Decision: TRIPLE CAPTAIN
+Recommendation strength: MODERATE
+Projected gain: +6.78
+Adjusted gain: +9.78
+Reason: Triple Captain would add one additional copy of the captain's projected 6.78 points. First-half expiry pressure adds 3.00 strategic points.
+
+MANUAL CHIP ACTION
+- Activate Triple Captain.
+
+LIFECYCLE
+Lifecycle status: PROCESSED
+Deadline recommendation: The saved manager state is ahead of the official FPL season clock. Do not advance or process another Gameweek until official data catches up.
+
+FINAL CHECKLIST
+- Complete the listed transfers in FPL.
+- Set captain to Bruno Borges Fernandes.
+- Set vice-captain to Harvey Barnes.
+- Arrange the bench in the listed order.
+- Activate Triple Captain.
+- Confirm all changes before the official deadline.
